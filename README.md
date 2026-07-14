@@ -2,7 +2,7 @@
 
 A Power BI dashboard analyzing supply chain performance across four European distribution centers, built on a synthetic dataset of ~9,800 orders spanning 12 months.
 
-![Dashboard overview](screenshots/dashboard_overview.png)
+![Dashboard overview](dashboard_overview.png)
 
 ## Overview
 
